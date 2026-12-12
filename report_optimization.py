@@ -227,7 +227,7 @@ def main():
         pb, pa = b[0] + b[1] * RTT, a[0] + a[1] * RTT
         print(f"  {name}: {pb:.1f} c -> {pa:.2f} c (x{pb / pa:.0f})")
 
-    # сохраняем сырые результаты для отчёта
+    # сохраняем сырые результаты 
     with open("results.json", "w", encoding="utf-8") as f:
         json.dump({"timers": timers, "before": {k: v[:4] for k, v in before.items()},
                    "after": {k: v[:4] for k, v in after.items()},
